@@ -55,7 +55,7 @@ function Hero() {
       <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-8 md:px-12 flex flex-col gap-5 sm:gap-6 items-start">
         <div className="font-mono text-xs sm:text-sm uppercase tracking-[0.25em] text-signal font-bold flex items-center gap-2">
           <span className="w-2 h-2 bg-signal rounded-full animate-pulse" />
-          Forward Deployed Engineering
+          AI Transformation
         </div>
         
         {/* Massive H1 Contrast */}
