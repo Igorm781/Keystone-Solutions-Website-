@@ -64,7 +64,7 @@ function Hero() {
             ref={title1Ref}
             className="block font-sans font-bold text-3xl sm:text-5xl md:text-6xl lg:text-7xl uppercase tracking-tighter"
           >
-            Orchestrate the
+            Redisgn the
           </span>
           <span
             ref={title2Ref}
