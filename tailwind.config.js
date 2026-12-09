@@ -13,7 +13,8 @@ export default {
         charcoal: "#111111",
       },
       fontFamily: {
-        sans: ["'Space Grotesk'", "sans-serif"],
+        sans: ["'Manrope'", "sans-serif"],
+        display: ["'Space Grotesk'", "sans-serif"],
         serif: ["'DM Serif Display'", "serif"],
         mono: ["'Space Mono'", "monospace"],
       },

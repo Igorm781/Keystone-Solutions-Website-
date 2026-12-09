@@ -19,7 +19,7 @@ function FAQ() {
     },
     {
       q: "Who owns the code and the agents?",
-      a: "You do. Unlike enterprise SaaS platforms that lock you into monthly licenses, you own the code, the custom integrations, the prompts and the agent configurations. If our contract ends, your systems continue to run exactly as they are without interruption."
+      a: "You do. Unlike enterprise SaaS platforms that lock you into monthly licenses, you own the code, the custom integrations, the prompts, and the agent configurations. If our contract ends, your systems continue to run exactly as they are without interruption."
     },
     {
       q: "How does pricing work?",
@@ -39,7 +39,7 @@ function FAQ() {
     <section id="faq" className="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto w-full text-left">
       <div className="flex flex-col gap-3 sm:gap-4 mb-10 sm:mb-16 text-left">
         <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">REASSURANCE PROTOCOLS</span>
-        <h2 className="font-sans text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
           FREQUENTLY RAISED OBJECTIONS
         </h2>
         <p className="font-sans text-charcoal/60 text-base sm:text-lg max-w-xl">

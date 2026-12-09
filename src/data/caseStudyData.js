@@ -15,7 +15,7 @@ export const caseStudy = {
   },
   
   challenge: {
-    description: "Our client, a mid-market heavy production industrial manufacturer, suffered from faulty tracking of labor to their assets, and were also in need of a Maintenance Clerk. With information not being accounted for accurately, true cost of labor and equipment reliability were slipping through their fingers. Legacy systems, broken and tedious workflows, and lastly, the need to fill in a position was creating friction between departments. The clerk position, once payroll taxes and benefits are counted, represents roughly $52K-$60K per year. Putting aside the price to onboard someone, the real problem came from the work itself quietly snowballing larger as time passed.",
+    description: "Our client, a mid-market heavy production industrial manufacturer, suffered from faulty tracking of labor to their assets, and was also in need of a Maintenance Clerk. With information not being accounted for accurately, true cost of labor and equipment reliability were slipping through their fingers. Legacy systems, broken and tedious workflows, and lastly, the need to fill a position were creating friction between departments. The clerk position, once payroll taxes and benefits are counted, represents roughly $52K-$60K per year. Putting aside the price to onboard someone, the real problem came from the work itself quietly snowballing larger as time passed.",
     metrics: [
       { label: "Clerk Position Cost", value: "$52K-$60K" },
       { label: "Initial Workflows Mapped", value: "3" },
@@ -29,7 +29,7 @@ export const caseStudy = {
     findings: [
       "Clerk position documentation showed 90%+ tasks could be automated by system logic",
       "Maintenance workflow tracking was inconsistent and prone to human error",
-      "Three manual workflows together totalled over 20 steps to complete the tracking process"
+      "Three manual workflows together totaled over 20 steps to complete the tracking process"
     ]
   },
   

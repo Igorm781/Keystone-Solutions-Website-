@@ -16,7 +16,7 @@ export const routes = [
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/logo.png`,
         image: `${SITE_URL}/og-image.jpg`,
-        email: 'Architect@Keystonesolution.co',
+        email: 'architect@keystonesolution.co',
         description: 'Custom AI-agent systems that automate manufacturing operations end-to-end. Built on your legacy physical and digital stack. Zero migrations, full code ownership.',
         areaServed: 'US',
         knowsAbout: [

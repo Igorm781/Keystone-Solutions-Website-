@@ -39,16 +39,16 @@ function Protocol() {
   return (
     <section
       ref={containerRef}
-      id="process"
+      id="how-we-work"
       className="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto w-full flex flex-col gap-10 sm:gap-12 text-left"
     >
       <div className="flex flex-col gap-4 mb-4 sm:mb-8">
-        <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">OPERATIONAL METHODOLOGY</span>
-        <h2 className="font-sans text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
-          THE ROADMAP TO AUTONOMY
+        <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">HOW WE WORK</span>
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
+          Three Steps, No Disruptions
         </h2>
-        <p className="font-sans text-charcoal/60 text-base sm:text-lg max-w-xl">
-          The goal isn't to automate your tasks—it's to transform your processes. Implemented in phases to eliminate risk, maintain complete business continuity, and ensure positive return on investment. Turning business ideas into architected software solutions.
+        <p className="font-sans text-charcoal/70 text-base sm:text-lg max-w-2xl leading-relaxed">
+          The goal isn&apos;t to automate your tasks—it&apos;s to transform your processes. Implemented in phases to eliminate risk, we learn how your operation runs, fix the parts that slow you down, and stay with you until the fixes stick.
         </p>
       </div>
 
@@ -60,15 +60,15 @@ function Protocol() {
           <div className="flex-1 flex flex-col justify-between h-full py-2 sm:py-4 text-left">
             <div>
               <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">STAGE 01</span>
-              <h3 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
-                The AI Opportunity Audit
+              <h3 className="font-display text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
+                AI Operations Audit
               </h3>
-              <p className="font-sans text-sm text-charcoal/70 leading-relaxed max-w-md">
-                We embed with multiple team members side-by-side to observe their operations & map their workflows. The more precise the audit, the more precise the solution, allowing us to isolate structural anomalies, capture undocumented knowledge, and design high-ROI system integration plans.
+              <p className="font-sans text-sm text-charcoal/75 leading-relaxed max-w-md">
+                We embed side-by-side with your team to observe daily operations and map how work actually moves across the floor. The more precise the audit, the stronger the fix—letting us pinpoint bottlenecks, capture undocumented know-how, and design a high-ROI integration plan.
               </p>
             </div>
-            <div className="font-mono text-[11px] text-charcoal/40 mt-4 md:mt-0 uppercase">
-              // Deliverable: Opportunity Map & Bottleneck Report
+            <div className="font-mono text-[11px] text-charcoal/45 mt-4 md:mt-0 uppercase">
+              // Deliverable: Workflow Map &amp; Bottleneck Report
             </div>
           </div>
 
@@ -115,15 +115,15 @@ function Protocol() {
           <div className="flex-1 flex flex-col justify-between h-full py-2 sm:py-4 text-left">
             <div>
               <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">STAGE 02</span>
-              <h3 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
-                Architecture & System Build
+              <h3 className="font-display text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
+                Custom System Build
               </h3>
-              <p className="font-sans text-sm text-charcoal/70 leading-relaxed max-w-md">
-                We design and program a lightweight, model-agnostic operating layer. We interface directly with your database and physical schedule trackers. Zero switching cost, zero legacy system migration.
+              <p className="font-sans text-sm text-charcoal/75 leading-relaxed max-w-md">
+                We build tools that work with the software you already use, so there&apos;s nothing new to migrate and nothing to switch over. Interfacing directly with your database and physical schedule trackers, you get working tools tested on your real workflows before they go live.
               </p>
             </div>
-            <div className="font-mono text-[11px] text-charcoal/40 mt-4 md:mt-0 uppercase">
-              // Deliverable: Sandbox Environment & Custom Agents
+            <div className="font-mono text-[11px] text-charcoal/45 mt-4 md:mt-0 uppercase">
+              // Deliverable: Tested Custom Agents on Your Existing Stack
             </div>
           </div>
 
@@ -156,15 +156,15 @@ function Protocol() {
           <div className="flex-1 flex flex-col justify-between h-full py-2 sm:py-4 text-left">
             <div>
               <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">STAGE 03</span>
-              <h3 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
-                Deployment & Autonomous Scale
+              <h3 className="font-display text-2xl sm:text-3xl uppercase tracking-tight mt-1 mb-3 sm:mb-4">
+                Deployment &amp; Autonomous Scale
               </h3>
-              <p className="font-sans text-sm text-charcoal/70 leading-relaxed max-w-md">
-                We launch custom agents into your enterprise, building on top of your existing software. We log exceptions in real-time, scale up pipeline throughput, and optimize agent triggers.
+              <p className="font-sans text-sm text-charcoal/75 leading-relaxed max-w-md">
+                We launch your custom agents directly on top of your existing software with human-in-the-loop safeguards. Once live, we log exceptions in real time, expand throughput across workflows, and fine-tune triggers so the gains stick.
               </p>
             </div>
-            <div className="font-mono text-[11px] text-charcoal/40 mt-4 md:mt-0 uppercase">
-              // Deliverable: Production Operations Dashboard & Retainer
+            <div className="font-mono text-[11px] text-charcoal/45 mt-4 md:mt-0 uppercase">
+              // Deliverable: Live Production System &amp; Ongoing Tuning
             </div>
           </div>
 

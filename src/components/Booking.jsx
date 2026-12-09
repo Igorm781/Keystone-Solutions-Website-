@@ -66,8 +66,8 @@ function Booking() {
                 <span className="w-2 h-2 bg-signal rounded-full animate-ping" />
                 Next Action
               </span>
-              <h2 className="font-sans text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter mb-4 leading-none">
-                BUILD A LIGHTER Stack.
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter mb-4 leading-none">
+                BUILD A LIGHTER STACK
               </h2>
               <p className="font-sans text-charcoal/70 text-base sm:text-lg leading-relaxed max-w-md">
                 Please fill in relevant information that will allow us to route your call appropriately.
@@ -96,7 +96,7 @@ function Booking() {
                     autoComplete="name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl brutalist-border font-sans text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
+                    className="w-full px-4 py-3 sm:py-2.5 rounded-xl brutalist-border font-sans text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
                   />
                 </div>
 
@@ -112,7 +112,7 @@ function Booking() {
                     autoComplete="email"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl brutalist-border font-sans text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
+                    className="w-full px-4 py-3 sm:py-2.5 rounded-xl brutalist-border font-sans text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
                   />
                 </div>
 
@@ -128,7 +128,7 @@ function Booking() {
                     autoComplete="organization-title"
                     value={formData.role}
                     onChange={(e) => setFormData({ ...formData, role: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl brutalist-border font-sans text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
+                    className="w-full px-4 py-3 sm:py-2.5 rounded-xl brutalist-border font-sans text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
                   />
                 </div>
 
@@ -144,7 +144,7 @@ function Booking() {
                     autoComplete="organization"
                     value={formData.company}
                     onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl brutalist-border font-sans text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
+                    className="w-full px-4 py-3 sm:py-2.5 rounded-xl brutalist-border font-sans text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-signal focus:bg-offwhite"
                   />
                 </div>
 
@@ -163,7 +163,7 @@ function Booking() {
                 )}
 
                 <div className="text-center mt-3 pt-3 border-t border-charcoal/10 font-mono text-[10px] sm:text-[11px] text-charcoal/60 uppercase">
-                  <span>Direct Inquiries: <a href="mailto:Architect@Keystonesolution.co" className="text-signal hover:underline font-bold">Architect@Keystonesolution.co</a></span>
+                  <span>Direct Inquiries: <a href="mailto:architect@keystonesolution.co" className="text-signal hover:underline font-bold">architect@keystonesolution.co</a></span>
                 </div>
               </form>
             ) : (
@@ -171,9 +171,9 @@ function Booking() {
                 <div className="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center border-2 border-emerald-500 text-emerald-600 shadow-brutalist">
                   <PhoneCall className="w-8 h-8" />
                 </div>
-                <h3 className="font-sans text-xl font-bold uppercase tracking-tight">Call Requested</h3>
+                <h3 className="font-display text-xl font-bold uppercase tracking-tight">Call Requested</h3>
                 <p className="font-sans text-sm text-charcoal/60 max-w-xs">
-                  Thank you, {formData.name}. We will contact you within 1 business day at <span className="font-mono text-xs font-bold text-charcoal">{formData.email}</span> to confirm your scheduling time. You can also reach our team directly at <a href="mailto:Architect@Keystonesolution.co" className="text-signal font-mono font-bold hover:underline">Architect@Keystonesolution.co</a>.
+                  Thank you, {formData.name}. We will contact you within 1 business day at <span className="font-mono text-xs font-bold text-charcoal">{formData.email}</span> to confirm your scheduling time. You can also reach our team directly at <a href="mailto:architect@keystonesolution.co" className="text-signal font-mono font-bold hover:underline">architect@keystonesolution.co</a>.
                 </p>
                 <button
                   onClick={() => {

@@ -1,8 +1,9 @@
-import { useEffect } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { ArrowRight, FileText } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Hero'
+import Preloader from '../components/Preloader'
 import Features from '../components/Features'
 import Philosophy from '../components/Philosophy'
 import Protocol from '../components/Protocol'
@@ -11,10 +12,23 @@ import Booking from '../components/Booking'
 import Footer from '../components/Footer'
 import { useSeo } from '../seo/useSeo'
 
+let hasPlayedPreloaderInSession = false
+
 function Home() {
   useSeo('/')
   const location = useLocation()
   const navigate = useNavigate()
+  const [showPreloader, setShowPreloader] = useState(() => !hasPlayedPreloaderInSession)
+  const [heroReady, setHeroReady] = useState(() => hasPlayedPreloaderInSession)
+
+  const handleRevealStart = useCallback(() => {
+    setHeroReady(true)
+  }, [])
+
+  const handlePreloaderComplete = useCallback(() => {
+    hasPlayedPreloaderInSession = true
+    setShowPreloader(false)
+  }, [])
 
   useEffect(() => {
     if (location.hash === '#privacy') {
@@ -33,13 +47,21 @@ function Home() {
   }, [location.hash, navigate])
   return (
     <div className="min-h-screen bg-offwhite text-charcoal relative flex flex-col items-center">
+      {/* Keystone Arch Assembly Pre-loader */}
+      {showPreloader && (
+        <Preloader
+          onRevealStart={handleRevealStart}
+          onComplete={handlePreloaderComplete}
+        />
+      )}
+
       {/* Top Navbar */}
       <Navbar />
 
       {/* Main Content Sections */}
       <main className="w-full flex-grow flex flex-col items-center">
         {/* 1. Hero Shot */}
-        <Hero />
+        <Hero isReady={heroReady} />
 
         {/* 2. Process Protocol Roadmap */}
         <Protocol />
@@ -54,7 +76,7 @@ function Home() {
         <section id="proof" className="py-16 sm:py-24 px-4 sm:px-6 max-w-5xl mx-auto w-full text-left">
           <div className="flex flex-col gap-3 sm:gap-4 mb-10 sm:mb-16">
             <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold">CLIENT CASE STUDY</span>
-            <h2 className="font-sans text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl uppercase tracking-tighter">
               PROOF IN PRODUCTION
             </h2>
             <p className="font-sans text-charcoal/60 text-base sm:text-lg max-w-xl">
@@ -74,7 +96,7 @@ function Home() {
                   <span className="font-mono text-xs uppercase tracking-wider font-bold">Maintenance & Labor Overhaul</span>
                 </div>
                 
-                <h3 className="font-sans text-2xl sm:text-3xl font-bold uppercase tracking-tight mb-4 text-left">
+                <h3 className="font-display text-2xl sm:text-3xl font-bold uppercase tracking-tight mb-4 text-left">
                   MAINTENANCE CLERK & PM ASSET TRACKING OVERHAUL
                 </h3>
                 
@@ -98,7 +120,7 @@ function Home() {
               <div className="p-4 bg-paper/20 rounded-2xl border border-charcoal/10 flex items-center justify-between">
                 <div>
                   <span className="font-mono text-[9px] text-charcoal/40 uppercase block">Clerk Tasks Automated</span>
-                  <span className="font-sans text-xl font-bold text-charcoal">90%+</span>
+                  <span className="font-display text-xl font-bold text-charcoal">90%+</span>
                 </div>
                 <div className="text-right font-mono text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-1 rounded">
                   vs 0%
@@ -109,7 +131,7 @@ function Home() {
               <div className="p-4 bg-paper/20 rounded-2xl border border-charcoal/10 flex items-center justify-between">
                 <div>
                   <span className="font-mono text-[9px] text-charcoal/40 uppercase block">Workflow Steps</span>
-                  <span className="font-sans text-xl font-bold text-charcoal">12 Steps</span>
+                  <span className="font-display text-xl font-bold text-charcoal">12 Steps</span>
                 </div>
                 <div className="text-right font-mono text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-1 rounded">
                   -40% vs 20
@@ -120,7 +142,7 @@ function Home() {
               <div className="p-4 bg-paper/20 rounded-2xl border border-charcoal/10 flex items-center justify-between">
                 <div>
                   <span className="font-mono text-[9px] text-charcoal/40 uppercase block">Labor Tracking Accuracy</span>
-                  <span className="font-sans text-xl font-bold text-charcoal">99.8%</span>
+                  <span className="font-display text-xl font-bold text-charcoal">99.8%</span>
                 </div>
                 <div className="text-right font-mono text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-1 rounded">
                   vs Faulty

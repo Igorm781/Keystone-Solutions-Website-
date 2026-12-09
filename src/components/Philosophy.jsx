@@ -67,13 +67,13 @@ function Philosophy() {
               ref={line1Ref}
               className="font-mono text-xs sm:text-sm md:text-base text-offwhite/60 uppercase tracking-widest leading-relaxed max-w-xl mx-auto"
             >
-              The Edge Is No Longer Who Has The Intelligence. It Is Where, How, And Why They Use It.
+              The Edge Is No Longer Who Has Intelligence. It Is Where, How, And Why They Use It.
             </p>
 
             {/* Core Philosophy Statement */}
             <h3
               ref={line2Ref}
-              className="font-sans text-3xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none"
+              className="font-display text-3xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none"
             >
               WE FOCUS ON
             </h3>

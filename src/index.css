@@ -5,13 +5,18 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: 'Manrope', sans-serif;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
-    @apply bg-offwhite text-charcoal overflow-x-hidden selection:bg-signal selection:text-offwhite;
+    @apply bg-offwhite text-charcoal font-sans selection:bg-signal selection:text-offwhite;
+    overflow-x: clip;
     position: relative;
-    min-height: 100vh;
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   /* Global CSS Noise Overlay */
@@ -28,7 +33,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-sans font-bold tracking-tight;
+    @apply font-display font-bold tracking-tight;
   }
 }
 

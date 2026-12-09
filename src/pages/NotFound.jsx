@@ -21,7 +21,7 @@ function NotFound() {
             ERROR 404 · ROUTE UNRESOLVED
           </span>
 
-          <h1 className="font-sans text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
             PAGE NOT FOUND
           </h1>
 

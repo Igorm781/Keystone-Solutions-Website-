@@ -41,31 +41,25 @@ function Footer() {
             >
               <svg
                 className="w-6 h-6 transition-transform duration-300 group-hover:scale-105"
-                viewBox="0 0 24 24"
+                viewBox="35 50 430 395"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                {/* Top Bar */}
-                <path d="M 9.9 2.8 L 14.1 2.8 L 14.1 3.5 L 9.9 3.5 Z" fill="currentColor" />
-                {/* Keystone (Central block) */}
-                <path d="M 10.3 4.75 L 13.7 4.75 L 12.99 8.33 L 11.01 8.33 Z" fill="currentColor" />
-                {/* Left Voussoir 1 */}
-                <path d="M 9.28 5.98 L 10.15 9.5 L 8.36 10.3 L 6.2 7.4 Z" fill="currentColor" />
-                {/* Left Voussoir 2 */}
-                <path d="M 5.46 8.14 L 7.68 10.92 L 6.44 12.4 L 3.23 10.8 Z" fill="currentColor" />
-                {/* Left Voussoir 3 */}
-                <path d="M 2.8 11.72 L 6.07 13.27 L 5.64 15.12 L 2.0 15.06 Z" fill="currentColor" />
-                {/* Left Pillar */}
-                <path d="M 2.25 16.41 L 5.46 16.41 L 5.46 20.98 L 2.25 20.98 Z" fill="currentColor" />
-                
-                {/* Right Voussoir 1 */}
-                <path d="M 14.72 5.98 L 17.8 7.4 L 15.64 10.3 L 13.85 9.5 Z" fill="currentColor" />
-                {/* Right Voussoir 2 */}
-                <path d="M 18.54 8.14 L 20.77 10.8 L 17.56 12.4 L 16.32 10.92 Z" fill="currentColor" />
-                {/* Right Voussoir 3 */}
-                <path d="M 21.2 11.72 L 22.0 15.06 L 18.36 15.12 L 17.93 13.27 Z" fill="currentColor" />
-                {/* Right Pillar */}
-                <path d="M 18.54 16.41 L 21.75 16.41 L 21.75 20.98 L 18.54 20.98 Z" fill="currentColor" />
+                {/* Foundation Pillars */}
+                <path d="M 54.90 345.80 A 7.50 7.50 0 0 1 62.40 338.30 L 111.60 338.30 A 7.50 7.50 0 0 1 119.10 345.80 L 119.10 422.10 A 7.50 7.50 0 0 1 111.60 429.60 L 62.40 429.60 A 7.50 7.50 0 0 1 54.90 422.10 Z" fill="currentColor" />
+                <path d="M 380.90 345.80 A 7.50 7.50 0 0 1 388.40 338.30 L 437.60 338.30 A 7.50 7.50 0 0 1 445.10 345.80 L 445.10 422.10 A 7.50 7.50 0 0 1 437.60 429.60 L 388.40 429.60 A 7.50 7.50 0 0 1 380.90 422.10 Z" fill="currentColor" />
+                {/* Lower Voussoirs */}
+                <path d="M 63.85 253.37 A 7.50 7.50 0 0 1 74.34 248.34 L 126.01 272.71 A 7.50 7.50 0 0 1 130.11 281.21 L 124.18 306.42 A 7.50 7.50 0 0 1 116.76 312.20 L 59.35 311.25 A 7.50 7.50 0 0 1 52.18 302.01 Z" fill="currentColor" />
+                <path d="M 425.66 248.34 A 7.50 7.50 0 0 1 436.15 253.37 L 447.82 302.01 A 7.50 7.50 0 0 1 440.65 311.25 L 383.24 312.20 A 7.50 7.50 0 0 1 375.82 306.42 L 369.89 281.21 A 7.50 7.50 0 0 1 373.99 272.71 Z" fill="currentColor" />
+                {/* Middle Voussoirs */}
+                <path d="M 113.22 179.83 A 7.50 7.50 0 0 1 124.83 179.96 L 159.77 223.61 A 7.50 7.50 0 0 1 159.67 233.11 L 142.70 253.44 A 7.50 7.50 0 0 1 133.59 255.35 L 83.18 230.14 A 7.50 7.50 0 0 1 80.78 218.62 Z" fill="currentColor" />
+                <path d="M 375.17 179.96 A 7.50 7.50 0 0 1 386.78 179.83 L 419.22 218.62 A 7.50 7.50 0 0 1 416.82 230.14 L 366.41 255.35 A 7.50 7.50 0 0 1 357.30 253.44 L 340.33 233.11 A 7.50 7.50 0 0 1 340.23 223.61 Z" fill="currentColor" />
+                {/* Upper Voussoirs */}
+                <path d="M 187.45 133.40 A 7.50 7.50 0 0 1 197.87 138.42 L 211.51 193.92 A 7.50 7.50 0 0 1 207.28 202.56 L 182.69 213.55 A 7.50 7.50 0 0 1 173.61 211.18 L 139.53 165.42 A 7.50 7.50 0 0 1 142.41 154.13 Z" fill="currentColor" />
+                <path d="M 302.13 138.42 A 7.50 7.50 0 0 1 312.55 133.40 L 357.59 154.13 A 7.50 7.50 0 0 1 360.47 165.42 L 326.39 211.18 A 7.50 7.50 0 0 1 317.31 213.55 L 292.72 202.56 A 7.50 7.50 0 0 1 288.49 193.92 Z" fill="currentColor" />
+                {/* Keystone & Crown Bar */}
+                <path d="M 217.78 113.86 A 7.50 7.50 0 0 1 225.13 104.90 L 274.87 104.90 A 7.50 7.50 0 0 1 282.22 113.86 L 271.00 170.46 A 7.50 7.50 0 0 1 263.64 176.50 L 236.36 176.50 A 7.50 7.50 0 0 1 229.00 170.46 Z" fill="#E63B2E" />
+                <rect x="206" y="65" width="88" height="9" rx="4.5" fill="#E63B2E" />
               </svg>
               KEYSTONE <span className="hidden sm:inline font-sans font-light text-sm tracking-widest opacity-60">SOLUTION</span>
             </Link>
@@ -80,7 +74,7 @@ function Footer() {
             <div className="grid grid-cols-2 gap-2 font-mono text-sm">
               <Link to="/" onClick={handleScrollToTop} className="hover:text-signal transition-colors">Home</Link>
               <Link to="/case-study" className="hover:text-signal transition-colors">Case Study</Link>
-              <a href="/#process" onClick={(e) => handleNavClick(e, 'process')} className="hover:text-signal transition-colors">Process</a>
+              <a href="/#how-we-work" onClick={(e) => handleNavClick(e, 'how-we-work')} className="hover:text-signal transition-colors">How We Work</a>
               <a href="/#faq" onClick={(e) => handleNavClick(e, 'faq')} className="hover:text-signal transition-colors">FAQ</a>
               <a href="/#book" onClick={(e) => handleNavClick(e, 'book')} className="hover:text-signal transition-colors">Book a Call</a>
             </div>
@@ -93,11 +87,11 @@ function Footer() {
             <div className="flex flex-col gap-1">
               <span className="font-mono text-[10px] text-offwhite/50 uppercase">Direct Architecture Inquiries</span>
               <a 
-                href="mailto:Architect@Keystonesolution.co" 
+                href="mailto:architect@keystonesolution.co" 
                 className="font-mono text-sm text-offwhite hover:text-signal transition-colors font-bold tracking-tight inline-flex items-center gap-1.5"
               >
                 <Mail className="w-3.5 h-3.5 text-signal" />
-                Architect@Keystonesolution.co
+                architect@keystonesolution.co
               </a>
             </div>
 

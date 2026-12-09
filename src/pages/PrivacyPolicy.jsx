@@ -31,7 +31,7 @@ function PrivacyPolicy() {
           <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold px-3 py-1 border border-signal/20 rounded-full bg-signal/10 w-fit">
             Legal & Data Protection Protocol
           </span>
-          <h1 className="font-sans text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
             Privacy Policy
           </h1>
         </div>
@@ -52,7 +52,7 @@ function PrivacyPolicy() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div className="flex flex-col gap-2">
-              <h3 className="font-sans text-xl font-bold uppercase tracking-tight">
+              <h3 className="font-display text-xl font-bold uppercase tracking-tight">
                 Our Commitment to Data Privacy
               </h3>
               <p className="font-sans text-sm text-charcoal/80 leading-relaxed">
@@ -67,7 +67,7 @@ function PrivacyPolicy() {
           
           {/* Section 1 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">01.</span> Scope & Purpose
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -77,7 +77,7 @@ function PrivacyPolicy() {
 
           {/* Section 2 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">02.</span> Information We Collect
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed mb-2">
@@ -119,7 +119,7 @@ function PrivacyPolicy() {
 
           {/* Section 3 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">03.</span> How We Use Your Information
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -134,7 +134,7 @@ function PrivacyPolicy() {
 
           {/* Section 4 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">04.</span> Data Sharing & Third-Party Processors
             </h2>
             <div className="p-4 bg-emerald-50 border border-emerald-500/30 rounded-xl font-mono text-xs text-emerald-800 flex items-center gap-2 mb-2">
@@ -147,7 +147,7 @@ function PrivacyPolicy() {
             <div className="flex flex-col gap-3 mt-1">
               <div className="border-l-2 border-signal pl-4 py-1">
                 <span className="font-mono text-xs font-bold uppercase text-charcoal block">Form Routing Infrastructure</span>
-                <span className="font-sans text-xs sm:text-sm text-charcoal/70">Form submissions are transmitted via encrypted HTTPS endpoints (FormSubmit API) directly to our private corporate routing inbox (<code className="font-mono text-xs">Architect@Keystonesolution.co</code>).</span>
+                <span className="font-sans text-xs sm:text-sm text-charcoal/70">Form submissions are transmitted via encrypted HTTPS endpoints (FormSubmit API) directly to our private corporate routing inbox (<code className="font-mono text-xs">architect@keystonesolution.co</code>).</span>
               </div>
               <div className="border-l-2 border-signal pl-4 py-1">
                 <span className="font-mono text-xs font-bold uppercase text-charcoal block">Inquiry & Scheduling Communications</span>
@@ -166,7 +166,7 @@ function PrivacyPolicy() {
 
           {/* Section 5 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">05.</span> Proprietary Client Manufacturing Data
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -180,7 +180,7 @@ function PrivacyPolicy() {
 
           {/* Section 6 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">06.</span> Data Retention & Your Rights
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -192,13 +192,13 @@ function PrivacyPolicy() {
               <li>Request complete and permanent deletion of your inquiry data from our communication records.</li>
             </ul>
             <p className="font-sans text-sm text-charcoal/70 leading-relaxed mt-2">
-              To exercise any of these rights, contact us directly at <a href="mailto:Architect@Keystonesolution.co" className="text-signal font-mono font-bold hover:underline">Architect@Keystonesolution.co</a>. Requests are confirmed and fulfilled within 10 business days.
+              To exercise any of these rights, contact us directly at <a href="mailto:architect@keystonesolution.co" className="text-signal font-mono font-bold hover:underline">architect@keystonesolution.co</a>. Requests are confirmed and fulfilled within 10 business days.
             </p>
           </section>
 
           {/* Section 7 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">07.</span> Contact & Inquiries
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -210,10 +210,10 @@ function PrivacyPolicy() {
                 <span className="font-sans text-sm text-charcoal/70">AI Integration & Architecture for Manufacturers</span>
               </div>
               <a
-                href="mailto:Architect@Keystonesolution.co"
+                href="mailto:architect@keystonesolution.co"
                 className="brutalist-button inline-flex items-center gap-2 text-xs font-mono"
               >
-                <Mail className="w-4 h-4" /> Architect@Keystonesolution.co
+                <Mail className="w-4 h-4" /> architect@keystonesolution.co
               </a>
             </div>
           </section>

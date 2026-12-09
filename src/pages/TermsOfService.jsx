@@ -31,7 +31,7 @@ function TermsOfService() {
           <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold px-3 py-1 border border-signal/20 rounded-full bg-signal/10 w-fit">
             Operational Engagement Protocol
           </span>
-          <h1 className="font-sans text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none">
             Terms of Service
           </h1>
         </div>
@@ -52,7 +52,7 @@ function TermsOfService() {
               <Scale className="w-6 h-6" />
             </div>
             <div className="flex flex-col gap-2">
-              <h3 className="font-sans text-xl font-bold uppercase tracking-tight">
+              <h3 className="font-display text-xl font-bold uppercase tracking-tight">
                 Engineering Governance & Autonomy
               </h3>
               <p className="font-sans text-sm text-charcoal/80 leading-relaxed">
@@ -67,7 +67,7 @@ function TermsOfService() {
 
           {/* Section 1 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">01.</span> Acceptance of Terms
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -77,7 +77,7 @@ function TermsOfService() {
 
           {/* Section 2 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">02.</span> Scope of Services & Engagements
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -90,7 +90,7 @@ function TermsOfService() {
 
           {/* Section 3 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">03.</span> Intellectual Property & Full Code Ownership
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -116,7 +116,7 @@ function TermsOfService() {
 
           {/* Section 4 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">04.</span> Booking Inquiries & Acceptable Use
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -131,7 +131,7 @@ function TermsOfService() {
 
           {/* Section 5 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">05.</span> Confidentiality & Non-Disclosure
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -141,7 +141,7 @@ function TermsOfService() {
 
           {/* Section 6 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">06.</span> Disclaimers & Limitation of Liability
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -154,7 +154,7 @@ function TermsOfService() {
 
           {/* Section 7 */}
           <section className="flex flex-col gap-3">
-            <h2 className="font-sans text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
+            <h2 className="font-display text-xl sm:text-2xl uppercase tracking-tight flex items-center gap-2 border-b-2 border-charcoal/20 pb-2">
               <span className="font-mono text-sm text-signal font-bold">07.</span> Contact & Legal Governance
             </h2>
             <p className="font-sans text-sm sm:text-base text-charcoal/80 leading-relaxed">
@@ -166,10 +166,10 @@ function TermsOfService() {
                 <span className="font-sans text-sm text-charcoal/70">Forward Deployed AI Integration & Architecture</span>
               </div>
               <a
-                href="mailto:Architect@Keystonesolution.co"
+                href="mailto:architect@keystonesolution.co"
                 className="brutalist-button inline-flex items-center gap-2 text-xs font-mono"
               >
-                <Mail className="w-4 h-4" /> Architect@Keystonesolution.co
+                <Mail className="w-4 h-4" /> architect@keystonesolution.co
               </a>
             </div>
           </section>

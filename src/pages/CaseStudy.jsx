@@ -27,7 +27,7 @@ function CaseStudy() {
           <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold px-3 py-1 border border-signal/20 rounded-full bg-signal/10 w-fit">
             {caseStudy.label}
           </span>
-          <h1 className="font-sans text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none max-w-4xl">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl uppercase tracking-tighter leading-none max-w-4xl">
             {caseStudy.title}
           </h1>
         </div>
@@ -74,7 +74,7 @@ function CaseStudy() {
 
         {/* 4. The Challenge Section */}
         <section className="mb-16">
-          <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
             The Operational Challenge
           </h2>
           <div className="flex flex-col lg:flex-row gap-12 items-start">
@@ -99,7 +99,7 @@ function CaseStudy() {
         {/* 5. The Audit Section */}
         <section className="mb-16">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b-2 border-charcoal pb-2 mb-6">
-            <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight">
+            <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight">
               The Mapping Audit
             </h2>
             <span className="font-mono text-xs uppercase tracking-widest text-signal font-bold mt-2 sm:mt-0">
@@ -132,7 +132,7 @@ function CaseStudy() {
 
         {/* 6. The Agentic Architecture Section */}
         <section className="mb-16">
-          <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
             The Custom Operating Layer
           </h2>
           <p className="font-sans text-base text-charcoal/80 leading-relaxed mb-8">
@@ -147,7 +147,7 @@ function CaseStudy() {
                   <span className="font-mono text-[10px] uppercase tracking-widest text-signal font-bold block mb-1">
                     AGENT 0{idx + 1}
                   </span>
-                  <h4 className="font-sans text-lg font-bold uppercase tracking-tight mb-3">
+                  <h4 className="font-display text-lg font-bold uppercase tracking-tight mb-3">
                     {agent.name}
                   </h4>
                   <p className="font-sans text-xs text-charcoal/70 leading-relaxed mb-4">
@@ -168,11 +168,11 @@ function CaseStudy() {
 
         {/* 7. Implementation Timeline Section */}
         <section className="mb-16">
-          <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
             Deployment Timeline
           </h2>
           <div className="overflow-x-auto brutalist-border rounded-2xl bg-offwhite shadow-brutalist">
-            <table className="w-full text-left font-sans border-collapse">
+            <table className="w-full min-w-[480px] text-left font-sans border-collapse">
               <thead>
                 <tr className="bg-charcoal text-offwhite border-b border-charcoal font-mono text-xs uppercase tracking-wider">
                   <th className="p-4 w-28">Timeline</th>
@@ -195,7 +195,7 @@ function CaseStudy() {
 
         {/* 8. Results Metric Tiles Section */}
         <section className="mb-16">
-          <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
             Operational Results
           </h2>
           
@@ -225,7 +225,7 @@ function CaseStudy() {
         {/* 9. ROI Value & Drivers Section */}
         <section className="mb-16">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between border-b-2 border-charcoal pb-2 mb-6">
-            <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight">
+            <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight">
               Financial ROI & Math
             </h2>
             <div className="font-sans text-lg sm:text-2xl font-bold text-charcoal mt-2 sm:mt-0">
@@ -235,8 +235,8 @@ function CaseStudy() {
           
           <div className="flex flex-col lg:flex-row gap-12 items-stretch">
             {/* Drivers list table */}
-            <div className="flex-1 overflow-hidden border-2 border-charcoal rounded-2xl bg-offwhite shadow-brutalist">
-              <table className="w-full text-left font-sans border-collapse">
+            <div className="flex-1 overflow-x-auto border-2 border-charcoal rounded-2xl bg-offwhite shadow-brutalist">
+              <table className="w-full min-w-[480px] text-left font-sans border-collapse">
                 <thead>
                   <tr className="bg-charcoal text-offwhite border-b border-charcoal font-mono text-[10px] uppercase tracking-wider">
                     <th className="p-3">Value Driver</th>
@@ -291,7 +291,7 @@ function CaseStudy() {
 
         {/* 10. Cross-Department Impact Section */}
         <section className="mb-20">
-          <h2 className="font-sans text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
+          <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight border-b-2 border-charcoal pb-2 mb-6">
             Second-Order Effects
           </h2>
           <div className="p-6 bg-paper/20 rounded-2xl border border-charcoal/10 text-left">
@@ -305,8 +305,8 @@ function CaseStudy() {
         <section className="w-full p-8 md:p-12 bg-charcoal text-offwhite rounded-[2.5rem] relative overflow-hidden brutalist-border shadow-brutalist">
           <div className="absolute inset-0 brutalist-grid-dark opacity-10 pointer-events-none" />
           <div className="relative z-10 flex flex-col items-center text-center gap-6 max-w-xl mx-auto">
-            <h3 className="font-sans text-2xl sm:text-4xl uppercase tracking-tighter leading-none">
-              Deploy similar systems on your floor.
+            <h3 className="font-display text-2xl sm:text-4xl uppercase tracking-tighter leading-none">
+              Deploy similar systems on your floor
             </h3>
             <p className="font-sans text-sm text-offwhite/70 leading-relaxed">
               We audit operations, architect bespoke agents, and synchronize legacy physical systems. Zero software lock-in, full code ownership.
