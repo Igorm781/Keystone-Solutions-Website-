@@ -72,7 +72,7 @@ function Hero({ isReady = true }) {
             ref={title2Ref}
             className="block font-serif italic text-[2.6rem] sm:text-7xl md:text-8xl lg:text-[7rem] xl:text-[7.5rem] text-signal mt-1 sm:mt-3 pl-0.5 sm:pl-3 leading-[0.98] sm:leading-[0.95]"
           >
-            Manufacturing Operations
+            Business Operations
           </span>
         </h1>
 
