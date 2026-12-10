@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Users, DollarSign, Database, AlertTriangle } from 'lucide-react'
+import { ArrowLeft, Users, DollarSign, Database, ArrowUpRight } from 'lucide-react'
 import { caseStudy } from '../data/caseStudyData'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import { CALENDLY_URL } from '../components/Booking'
 import { useSeo } from '../seo/useSeo'
 
 function CaseStudy() {
@@ -226,66 +227,39 @@ function CaseStudy() {
         <section className="mb-16">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between border-b-2 border-charcoal pb-2 mb-6">
             <h2 className="font-display text-2xl sm:text-3xl uppercase tracking-tight">
-              Financial ROI & Math
+              Financial ROI &amp; Math
             </h2>
             <div className="font-sans text-lg sm:text-2xl font-bold text-charcoal mt-2 sm:mt-0">
-              Est. Year-One Savings: <span className="text-emerald-600">{caseStudy.roi.value}</span>
+              Est. Annual Savings: <span className="text-emerald-600">{caseStudy.roi.value}</span>
             </div>
           </div>
-          
-          <div className="flex flex-col lg:flex-row gap-12 items-stretch">
-            {/* Drivers list table */}
-            <div className="flex-1 overflow-x-auto border-2 border-charcoal rounded-2xl bg-offwhite shadow-brutalist">
-              <table className="w-full min-w-[480px] text-left font-sans border-collapse">
-                <thead>
-                  <tr className="bg-charcoal text-offwhite border-b border-charcoal font-mono text-[10px] uppercase tracking-wider">
-                    <th className="p-3">Value Driver</th>
-                    <th className="p-3 w-28">Amount</th>
-                    <th className="p-3">Sourcing Math</th>
+
+          <div className="w-full overflow-x-auto border-2 border-charcoal rounded-2xl bg-offwhite shadow-brutalist">
+            <table className="w-full min-w-[520px] text-left font-sans border-collapse">
+              <thead>
+                <tr className="bg-charcoal text-offwhite border-b border-charcoal font-mono text-xs uppercase tracking-wider">
+                  <th className="p-4 w-64">Value Driver</th>
+                  <th className="p-4 w-36">Annual Impact</th>
+                  <th className="p-4">Operational Breakdown</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-charcoal/10 text-xs sm:text-sm">
+                {caseStudy.roi.drivers.map((driver, idx) => (
+                  <tr key={idx} className="hover:bg-paper/20 transition-colors">
+                    <td className="p-4 font-bold uppercase tracking-tight">{driver.driver}</td>
+                    <td className="p-4 font-mono font-bold text-emerald-600">{driver.amount}</td>
+                    <td className="p-4 text-charcoal/75 leading-relaxed">{driver.method}</td>
                   </tr>
-                </thead>
-                <tbody className="divide-y divide-charcoal/10 text-xs">
-                  {caseStudy.roi.drivers.map((driver, idx) => (
-                    <tr key={idx} className="hover:bg-paper/20 transition-colors">
-                      <td className="p-3 font-bold uppercase tracking-tight">{driver.driver}</td>
-                      <td className="p-3 font-mono font-bold text-emerald-600">{driver.amount}</td>
-                      <td className="p-3 text-charcoal/70 leading-relaxed">{driver.method}</td>
-                    </tr>
-                  ))}
-                  <tr className="bg-paper/40 font-mono text-[11px] border-t-2 border-charcoal/20">
-                    <td className="p-3 font-bold uppercase">Gross Projected Savings</td>
-                    <td className="p-3 font-bold text-charcoal">{caseStudy.roi.gross}</td>
-                    <td className="p-3 text-charcoal/60">Sum of identified gross value drivers</td>
-                  </tr>
-                  <tr className="bg-amber-50/50 font-mono text-[11px] text-amber-900">
-                    <td className="p-3 font-bold uppercase">15% Discount Buffer</td>
-                    <td className="p-3 font-bold text-amber-700">{caseStudy.roi.discount}</td>
-                    <td className="p-3 text-amber-800/70">Conservative variance buffer deducted</td>
-                  </tr>
-                  <tr className="bg-charcoal text-offwhite font-mono text-xs font-bold">
-                    <td className="p-3 uppercase">Net Estimated Savings</td>
-                    <td className="p-3 text-emerald-400">{caseStudy.roi.value}</td>
-                    <td className="p-3 text-offwhite/70">Conservative Year-One Value</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            
-            {/* Assumptions explanation box */}
-            <div className="w-full lg:w-80 p-5 bg-paper/20 rounded-2xl border border-charcoal/10 flex flex-col gap-4">
-              <span className="font-mono text-[10px] uppercase font-bold text-charcoal/50 block tracking-widest border-b border-charcoal/10 pb-2">
-                Stated Assumptions
-              </span>
-              <p className="font-sans text-xs text-charcoal/60 leading-relaxed">
-                {caseStudy.roi.methodology}
-              </p>
-              <div className="flex items-start gap-2 text-amber-700 bg-amber-50 border border-amber-200 p-3 rounded-xl">
-                <AlertTriangle className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span className="font-mono text-[9px] uppercase leading-relaxed font-bold">
-                  Under-claiming policy: we apply a strict 15% discount buffer.
-                </span>
-              </div>
-            </div>
+                ))}
+                <tr className="bg-charcoal text-offwhite font-mono text-xs sm:text-sm font-bold">
+                  <td className="p-4 uppercase">Total Annual Value</td>
+                  <td className="p-4 text-emerald-400">{caseStudy.roi.value}/yr</td>
+                  <td className="p-4 text-offwhite/75 font-sans text-xs sm:text-sm font-normal">
+                    {caseStudy.roi.range} fully loaded position retired + accurate asset cost allocation &amp; uptime assurance
+                  </td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </section>
 
@@ -311,12 +285,14 @@ function CaseStudy() {
             <p className="font-sans text-sm text-offwhite/70 leading-relaxed">
               We audit operations, architect bespoke agents, and synchronize legacy physical systems. Zero software lock-in, full code ownership.
             </p>
-            <Link
-              to="/#book"
-              className="brutalist-button py-3 px-8 text-xs font-mono tracking-wider"
+            <a
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="brutalist-button inline-flex items-center gap-2 py-3 px-8 text-xs font-mono tracking-wider"
             >
-              BOOK A DISCOVERY CALL
-            </Link>
+              BOOK A DISCOVERY CALL <ArrowUpRight className="w-4 h-4" />
+            </a>
           </div>
         </section>
 

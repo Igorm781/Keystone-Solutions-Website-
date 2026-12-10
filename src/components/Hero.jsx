@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
-import { ArrowDown } from 'lucide-react'
+import { ArrowDown, ArrowUpRight } from 'lucide-react'
 import gsap from 'gsap'
+import { CALENDLY_URL } from './Booking'
 
 function Hero({ isReady = true }) {
   const heroRef = useRef(null)
@@ -89,14 +90,12 @@ function Hero({ isReady = true }) {
           className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-3 sm:mt-4 w-full sm:w-auto"
         >
           <a
-            href="#book"
-            onClick={(e) => {
-              e.preventDefault()
-              document.getElementById('book')?.scrollIntoView({ behavior: 'smooth' })
-            }}
-            className="brutalist-button w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] text-center"
+            href={CALENDLY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="brutalist-button w-full sm:w-auto inline-flex items-center justify-center gap-1.5 min-h-[48px] text-center"
           >
-            Book a Call
+            Book a Call <ArrowUpRight className="w-4 h-4" />
           </a>
           <a
             href="#how-we-work"

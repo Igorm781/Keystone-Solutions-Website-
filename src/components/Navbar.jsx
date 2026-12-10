@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
+import { CALENDLY_URL } from './Booking'
 
 function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -105,6 +106,13 @@ function Navbar() {
             >
               How We Work
             </a>
+            <a
+              href="/#results"
+              onClick={(e) => handleNavClick(e, 'results')}
+              className="hover:text-signal transition-colors duration-200 py-1"
+            >
+              Results
+            </a>
             <Link
               to="/case-study"
               className={`hover:text-signal transition-colors duration-200 py-1 ${
@@ -125,8 +133,9 @@ function Navbar() {
           {/* Action CTA Button */}
           <div className="hidden md:block">
             <a
-              href="/#book"
-              onClick={(e) => handleNavClick(e, 'book')}
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className={`inline-flex items-center gap-1.5 px-5 py-2 rounded-full border font-mono text-xs font-bold uppercase transition-all duration-300 scale-100 hover:scale-105 ${
                 isScrolled || isSubPage
                   ? 'bg-signal text-offwhite border-charcoal hover:bg-charcoal hover:text-offwhite hover:shadow-[2px_2px_0px_0px_rgba(17,17,17,1)]'
@@ -165,6 +174,13 @@ function Navbar() {
             >
               How We Work
             </a>
+            <a
+              href="/#results"
+              onClick={(e) => handleNavClick(e, 'results')}
+              className="text-offwhite hover:text-signal transition-colors py-2"
+            >
+              Results
+            </a>
             <Link
               to="/case-study"
               onClick={() => setIsMobileMenuOpen(false)}
@@ -180,8 +196,10 @@ function Navbar() {
               FAQ
             </a>
             <a
-              href="/#book"
-              onClick={(e) => handleNavClick(e, 'book')}
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsMobileMenuOpen(false)}
               className="mt-3 w-full py-3.5 px-8 bg-signal text-offwhite border-2 border-offwhite font-mono text-sm font-bold uppercase hover:bg-offwhite hover:text-charcoal transition-all rounded-xl"
             >
               Book a Call

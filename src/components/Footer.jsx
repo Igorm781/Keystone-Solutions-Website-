@@ -1,5 +1,6 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Mail } from 'lucide-react'
+import { CALENDLY_URL } from './Booking'
 
 function Footer() {
   const currentYear = new Date().getFullYear()
@@ -75,8 +76,9 @@ function Footer() {
               <Link to="/" onClick={handleScrollToTop} className="hover:text-signal transition-colors">Home</Link>
               <Link to="/case-study" className="hover:text-signal transition-colors">Case Study</Link>
               <a href="/#how-we-work" onClick={(e) => handleNavClick(e, 'how-we-work')} className="hover:text-signal transition-colors">How We Work</a>
+              <a href="/#results" onClick={(e) => handleNavClick(e, 'results')} className="hover:text-signal transition-colors">Results</a>
               <a href="/#faq" onClick={(e) => handleNavClick(e, 'faq')} className="hover:text-signal transition-colors">FAQ</a>
-              <a href="/#book" onClick={(e) => handleNavClick(e, 'book')} className="hover:text-signal transition-colors">Book a Call</a>
+              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="hover:text-signal transition-colors">Book a Call</a>
             </div>
           </div>
           
